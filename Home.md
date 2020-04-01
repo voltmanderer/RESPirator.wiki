@@ -7,6 +7,7 @@ The overarching goal of RESPirator is to investigate the viability of using [Ele
 As conceived, major components needed for this to be a successful project are:
 * High-voltage power supply
 * Electrostatic precipator chamber with proper high voltage guarding
+* Ozone mitigation
 * Enclosure
 * Tight-fitting mask with inhale/exhale airflow management and exhale filtering
 
