@@ -1,6 +1,6 @@
 Welcome to the RESPirator wiki! (V 0.01a)
 
-For updates on project status, see [Change-Log](/voltmanderer/wiki/Change-Log)
+For updates on project status, see [Change-Log](/voltmanderer/RESPirator/wiki/Change-Log)
 
 This project was established resulting from an [RFC (Request for Comment)](https://www.reddit.com/r/engineering/comments/foisaz/electrostatic_precipitator_with_uvc_ozone/?utm_source=share&utm_medium=web2x) in Reddit's /r/engineering forum on 3/25/2020 as healthcare workers are facing shortages of key PPE (Personal Protective Equipment), most notably N95 Respirator masks.
 
